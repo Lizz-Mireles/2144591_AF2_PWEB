@@ -74,3 +74,10 @@ correo::before { content: "Correo: "; }
   intercambio_fime { grid-template-columns: minmax(0, 1fr); padding-top: 64px; }
   .head { grid-template-columns: minmax(0, 1fr); }
 }
+
+
+/* Vista del archivo en XML (ventana de código) */
+.codigo { grid-column: 1 / -1; overflow: hidden; border: 1px solid #3a403d; border-radius: 14px; background: #0d0f0e; box-shadow: 0 14px 40px rgba(0, 0, 0, .45); }
+.codigo-barra { display: flex; align-items: center; padding: 10px 16px; background: #1a1d1b; border-bottom: 1px solid #3a403d; font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace; font-size: .8rem; color: #b9bfba; }
+.puntos { display: inline-block; width: 11px; height: 11px; margin-right: 52px; border-radius: 50%; background: #e06c5a; box-shadow: 18px 0 #e0b44c, 36px 0 #8fae95; }
+.codigo pre { margin: 0; padding: 20px 22px; overflow-x: auto; white-space: pre; font-family: "IBM Plex Mono", ui-monospace, Menlo, monospace; font-size: .85rem; line-height: 1.7; color: #8fae95; border-left: 4px solid #c2a65a; }
