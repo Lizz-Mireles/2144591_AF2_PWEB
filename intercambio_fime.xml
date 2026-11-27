@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<intercambio_fime>
+
+  <!-- UNIVERSIDADES NACIONALES -->
+  <universidad tipo="nacional">
+    <nombre>Universidad Nacional Autónoma de México (UNAM)</nombre>
+    <pais>México</pais>
+    <ciudad>Ciudad de México</ciudad>
+    <programa>Movilidad Académica Nacional UANL</programa>
+    <contacto>Coordinación de Titulación y Movilidad Académica de la FIME</contacto>
+    <correo>movilidad.fime@gmail.com</correo>
+  </universidad>
+
+  <universidad tipo="nacional">
+    <nombre>Instituto Politécnico Nacional (IPN)</nombre>
+    <pais>México</pais>
+    <ciudad>Ciudad de México</ciudad>
+    <programa>Movilidad Académica Nacional UANL</programa>
+    <contacto>Coordinación de Titulación y Movilidad Académica de la FIME</contacto>
+    <correo>movilidad.fime@gmail.com</correo>
+  </universidad>
+
+  <universidad tipo="nacional">
+    <nombre>Universidad de Guadalajara (UdeG)</nombre>
+    <pais>México</pais>
+    <ciudad>Guadalajara, Jalisco</ciudad>
+    <programa>Movilidad Académica Nacional UANL</programa>
+    <contacto>Coordinación de Titulación y Movilidad Académica de la FIME</contacto>
+    <correo>movilidad.fime@gmail.com</correo>
+  </universidad>
+
+  <universidad tipo="nacional">
+    <nombre>Universidad de Guanajuato (UG)</nombre>
+    <pais>México</pais>
+    <ciudad>Guanajuato, Guanajuato</ciudad>
+    <programa>Movilidad Académica Nacional UANL</programa>
+    <contacto>Coordinación de Titulación y Movilidad Académica de la FIME</contacto>
+    <correo>movilidad.fime@gmail.com</correo>
+  </universidad>
+
+  <universidad tipo="nacional">
+    <nombre>Universidad Autónoma de San Luis Potosí (UASLP)</nombre>
+    <pais>México</pais>
+    <ciudad>San Luis Potosí, San Luis Potosí</ciudad>
+    <programa>Movilidad Académica Nacional UANL</programa>
+    <contacto>Coordinación de Titulación y Movilidad Académica de la FIME</contacto>
+    <correo>movilidad.fime@gmail.com</correo>
+  </universidad>
+
+  <universidad tipo="nacional">
+    <nombre>Universidad Michoacana de San Nicolás de Hidalgo (UMSNH)</nombre>
+    <pais>México</pais>
+    <ciudad>Morelia, Michoacán</ciudad>
+    <programa>Movilidad Académica Nacional UANL</programa>
+    <contacto>Coordinación de Titulación y Movilidad Académica de la FIME</contacto>
+    <correo>movilidad.fime@gmail.com</correo>
+  </universidad>
+
+  <universidad tipo="nacional">
+    <nombre>Universidad Autónoma de Coahuila (UAdeC)</nombre>
+    <pais>México</pais>
+    <ciudad>Saltillo, Coahuila</ciudad>
+    <programa>Movilidad Académica Nacional UANL</programa>
+    <contacto>Coordinación de Titulación y Movilidad Académica de la FIME</contacto>
+    <correo>movilidad.fime@gmail.com</correo>
+  </universidad>
+
+  <universidad tipo="nacional">
+    <nombre>Universidad Autónoma de Zacatecas (UAZ)</nombre>
+    <pais>México</pais>
+    <ciudad>Zacatecas, Zacatecas</ciudad>
+    <programa>Movilidad Académica Nacional UANL</programa>
+    <contacto>Coordinación de Titulación y Movilidad Académica de la FIME</contacto>
+    <correo>movilidad.fime@gmail.com</correo>
+  </universidad>
+
+  <universidad tipo="nacional">
+    <nombre>CINVESTAV, Unidad Saltillo</nombre>
+    <pais>México</pais>
+    <ciudad>Ramos Arizpe, Coahuila</ciudad>
+    <programa>Movilidad Académica Nacional UANL</programa>
+    <contacto>Coordinación de Titulación y Movilidad Académica de la FIME</contacto>
+    <correo>movilidad.fime@gmail.com</correo>
+  </universidad>
+
+  <universidad tipo="nacional">
+    <nombre>Instituto Tecnológico y de Estudios Superiores de Monterrey (ITESM)</nombre>
+    <pais>México</pais>
+    <ciudad>Monterrey, Nuevo León</ciudad>
+    <programa>Movilidad Académica Nacional UANL (sujeta a convenio específico)</programa>
+    <contacto>Coordinación de Titulación y Movilidad Académica de la FIME</contacto>
+    <correo>movilidad.fime@gmail.com</correo>
+  </universidad>
+
+  <universidad tipo="nacional">
+    <nombre>Universidad de Monterrey (UDEM)</nombre>
+    <pais>México</pais>
+    <ciudad>San Pedro Garza García, Nuevo León</ciudad>
+    <programa>Movilidad Académica Nacional UANL (sujeta a convenio específico)</programa>
+    <contacto>Coordinación de Titulación y Movilidad Académica de la FIME</contacto>
+    <correo>movilidad.fime@gmail.com</correo>
+  </universidad>
+
+  <!-- UNIVERSIDADES INTERNACIONALES -->
+  <universidad tipo="internacional">
+    <nombre>Universidad de Kumamoto</nombre>
+    <pais>Japón</pais>
+    <ciudad>Kumamoto</ciudad>
+    <programa>Intercambio con universidades japonesas</programa>
+    <contacto>Dr. Rodolfo Morales</contacto>
+    <correo>rodolfo.garzamr@uanl.edu.mx</correo>
+  </universidad>
+
+  <universidad tipo="internacional">
+    <nombre>Universidad de Nagoya</nombre>
+    <pais>Japón</pais>
+    <ciudad>Nagoya</ciudad>
+    <programa>Intercambio con universidades japonesas</programa>
+    <contacto>Dr. Rodolfo Morales</contacto>
+    <correo>rodolfo.garzamr@uanl.edu.mx</correo>
+  </universidad>
+
+  <universidad tipo="internacional">
+    <nombre>Universidades de Alemania (a elegir en la convocatoria)</nombre>
+    <pais>Alemania</pais>
+    <ciudad>Según la universidad elegida</ciudad>
+    <programa>Convocatoria DAAD: Programa Especial para los Jóvenes Ingenieros DAAD</programa>
+    <contacto>Coordinación de Titulación y Movilidad Académica de la FIME</contacto>
+    <correo>movilidad.fime@gmail.com</correo>
+  </universidad>
+
+  <universidad tipo="internacional">
+    <nombre>Universidades de Estados Unidos (a elegir en la convocatoria)</nombre>
+    <pais>Estados Unidos</pais>
+    <ciudad>Según la universidad elegida</ciudad>
+    <programa>Convocatoria CONAHEC</programa>
+    <contacto>Coordinación de Titulación y Movilidad Académica de la FIME</contacto>
+    <correo>contactofime@uanl.mx</correo>
+  </universidad>
+
+  <universidad tipo="internacional">
+    <nombre>Universidades de Canadá (a elegir en la convocatoria)</nombre>
+    <pais>Canadá</pais>
+    <ciudad>Según la universidad elegida</ciudad>
+    <programa>Convocatoria CONAHEC</programa>
+    <contacto>Coordinación de Titulación y Movilidad Académica de la FIME</contacto>
+    <correo>contactofime@uanl.mx</correo>
+  </universidad>
+
+  <!-- FOOTER
+       Programación web
+       Hora: N5   Grupo 002
+       Nombre: Lizzie Anette Mireles Tejada
+       Matrícula: 2144591
+       Carrera: ITS
+  -->
+
+</intercambio_fime>
