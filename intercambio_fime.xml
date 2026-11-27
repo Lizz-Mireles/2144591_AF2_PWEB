@@ -3,7 +3,7 @@
 <intercambio_fime xmlns:h="http://www.w3.org/1999/xhtml">
 
   <!-- ENCABEZADO (elementos XHTML solo para el diseño) -->
-  <h:a class="btn-pia" href="https://dvdatogro-123.github.io/PIA_PROGWEB_EQ1/"><h:img src="img/icon-back.png" alt="" width="18" height="18"/>Redirigir al PIA</h:a>
+  <h:a class="btn-pia" href="https://dvdatogro-123.github.io/AF03-PIA/"><h:img src="img/icon-back.png" alt="" width="18" height="18"/>Redirigir al PIA</h:a>
 
   <h:div class="head">
     <h:div class="head-text">
