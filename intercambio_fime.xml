@@ -180,6 +180,36 @@
     <h:a class="sitio" href="https://www.conahec.org/" target="_blank" rel="noopener" onclick="alert('Vas a abrir en una pestaña nueva el sitio oficial de: Universidades de Canadá (a elegir en la convocatoria).')"><h:img src="img/icon-external.png" alt="" width="16" height="16"/>Sitio oficial</h:a>
   </universidad>
 
+    <h:h2>Vista del archivo en XML</h:h2>
+
+  <h:div class="codigo">
+    <h:div class="codigo-barra"><h:span class="puntos"></h:span>intercambio_fime.xml</h:div>
+<h:pre>&lt;?xml version="1.0" encoding="UTF-8"?&gt;
+&lt;intercambio_fime&gt;
+
+  &lt;universidad tipo="nacional"&gt;
+    &lt;nombre&gt;Universidad Nacional Autónoma de México (UNAM)&lt;/nombre&gt;
+    &lt;pais&gt;México&lt;/pais&gt;
+    &lt;ciudad&gt;Ciudad de México&lt;/ciudad&gt;
+    &lt;programa&gt;Movilidad Académica Nacional UANL&lt;/programa&gt;
+    &lt;contacto&gt;Coordinación de Titulación y Movilidad Académica de la FIME&lt;/contacto&gt;
+    &lt;correo&gt;movilidad.fime@gmail.com&lt;/correo&gt;
+  &lt;/universidad&gt;
+
+  &lt;universidad tipo="internacional"&gt;
+    &lt;nombre&gt;Universidad de Kumamoto&lt;/nombre&gt;
+    &lt;pais&gt;Japón&lt;/pais&gt;
+    &lt;ciudad&gt;Kumamoto&lt;/ciudad&gt;
+    &lt;programa&gt;Intercambio con universidades japonesas&lt;/programa&gt;
+    &lt;contacto&gt;Dr. Rodolfo Morales&lt;/contacto&gt;
+    &lt;correo&gt;rodolfo.garzamr@uanl.edu.mx&lt;/correo&gt;
+  &lt;/universidad&gt;
+
+  ...
+
+&lt;/intercambio_fime&gt;</h:pre>
+  </h:div>
+  
   <!-- FOOTER -->
   <h:div class="footer">
     <h:div>
